@@ -25,6 +25,8 @@ python scripts/run_study.py --config config.json --data data --output result
 
 生成 outcomes.csv、features.csv、execution-ledger.csv、comparison.csv、yearly.csv、report.json 和输入散列。result 中已有 report.json 时禁止覆盖；复现请使用新的输出目录。原始数据的再分发取决于数据授权，公开仓库不要打包账户数据、操作审计或登录信息。
 
+已有逐合约行情和 `execution-ledger.csv` 时，可以另跑[历史成交限制对照](historical-execution.md)，逐步加上整数手、保证金和涨跌停。它是原经济回放之后的独立情景，不替换上面的结果。
+
 ## 口径与失败边界
 
 - 同一持仓区间的两端必须来自同一个实际合约，不能把主连换月跳空计作利润。

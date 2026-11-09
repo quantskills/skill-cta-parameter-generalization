@@ -1,0 +1,9 @@
+{
+  "initial_capital": 2000000,
+  "multiplier": 1000,
+  "margin_rate_assumed": 0.20,
+  "fee_bps_one_way": 4,
+  "slippage_bps_one_way": 4,
+  "price_basis": "PandaData SC historical day-session opens and supplied daily price limits",
+  "margin_note": "Fixed stress assumption, not dated exchange or broker margin"
+}

@@ -40,6 +40,6 @@ python -m venv .venv
 
 ## 文件放在哪
 
-日常从 [`start.py`](start.py) 进。[`examples/`](examples/) 有研究配置和历史对比表。想单独看看手数、保证金和限价怎样影响模拟成交，按[成交约束示例](references/execution-constraints.md)操作，它不会改写原来的回测。
+日常从 [`start.py`](start.py) 进。[`examples/`](examples/) 有研究配置和历史对比表。想看整数手、保证金和涨跌停会让历史回放差多少，读[历史成交限制对照](references/historical-execution.md)。想用小样例理解挡单，可跑[单合约成交约束示例](references/execution-constraints.md)。两种回放都不会改写原研究结果。
 
 [详细入门](references/getting-started.md) · [历史商品数据怎么回放](references/replay.md) · [EVO 验证记录](references/evo-recovery-20261105.md)
