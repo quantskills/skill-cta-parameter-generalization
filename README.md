@@ -1,3 +1,19 @@
+<!-- LIANGSHUYUAN:BADGE:START -->
+<div align="center">
+
+[![量枢院](https://img.shields.io/static/v1?label=%E9%87%8F%E6%9E%A2%E9%99%A2&message=Quant+Pivot+Academy&color=0f172a&style=for-the-badge)](https://lsy.quant789.com/)
+[![期次](https://img.shields.io/static/v1?label=%E6%9C%9F%E6%AC%A1&message=%E9%87%8F%E6%9E%A2%E9%99%A2%E5%9B%9B%E6%9C%9F&color=0e6ba8&style=for-the-badge)](https://github.com/quantskills/LiangShuYuan)
+[![成员](https://img.shields.io/static/v1?label=%E9%87%8F%E6%9E%A2%E9%99%A2%E6%88%90%E5%91%98&message=Duzey&color=d97706&style=for-the-badge)](https://lsy.quant789.com/honors)
+
+**🏛️ 量枢院（Quant Pivot Academy）共创成果** · **量枢院四期（2026年11月）** · 编号 `LSY04-E3` · 作者：**Duzey**
+
+量枢院是 PandaAI 生态中的 AI 量化研究共建社区 · [🏛️ 量枢院官网](https://lsy.quant789.com/) · [🏆 公开荣誉榜](https://lsy.quant789.com/honors) · [📚 全部往期成果](https://github.com/quantskills/LiangShuYuan) · [🌐 三平台策略展厅](https://quantskills.github.io/LiangShuYuan/)
+
+</div>
+
+---
+<!-- LIANGSHUYUAN:BADGE:END -->
+
 # CTA 策略参数怎么选
 
 一套期货策略在螺纹钢上选出来的参数，换到别的品种后还好用吗？这个工具用你已有的回测结果比较几种选法。比如把趋势策略的观察天数固定下来，或者让所有品种共用一套参数、让相近品种分组共用、给每个品种单独挑。它把熟悉的品种和没参与选参的品种分开报告，方便看出复杂选法的好处能不能带到新地方。
